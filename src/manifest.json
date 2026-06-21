@@ -1,0 +1,21 @@
+{
+  "name": "WorldToolkit",
+  "appid": "__UNI__WORLDTOOLKIT",
+  "description": "多端工具小程序",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "app-plus": {
+    "usingComponents": true
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false
+    },
+    "usingComponents": true
+  },
+  "h5": {
+    "title": "WorldToolkit"
+  }
+}
